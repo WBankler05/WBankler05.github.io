@@ -2,7 +2,7 @@
   "slug": "electric-vehicle",
   "title": "Electric Vehicle Drivetrain",
   "status": "featured",
-  "order": 1,
+  "order": 2,
   "tagline": "A battery-powered vehicle geared for controlled torque and a repeatable 10 ft run.",
   "summary": "Designed and built an electric vehicle that travels 10 ft unaided. I modeled the full drivetrain in SolidWorks, soldered the electronics, and iterated the gearing to an 11.2:1 reduction.",
   "cover": "media/projects/electric-vehicle/ev-final.jpg",

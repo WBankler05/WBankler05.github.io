@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Heel-Tester Cam Machine | William Bankler</title>
+<meta name="description" content="Designed the cam profile, sized the hydraulics, modeled the full machine in SolidWorks, verified every key part against failure, and built a working 3/4-scale prototype. Every part clears its required safety factor by at least a factor of two.">
+<meta property="og:title" content="Heel-Tester Cam Machine | William Bankler"><meta property="og:description" content="Designed the cam profile, sized the hydraulics, modeled the full machine in SolidWorks, verified every key part against failure, and built a working 3/4-scale prototype. Every part clears its required safety factor by at least a factor of two."><meta property="og:type" content="website"><meta property="og:image" content="https://wbankler05.github.io/media/projects/heel-tester-cam-machine/cam-exploded-assembly.jpg">
+<link rel="icon" href="../static/favicon.svg?v=afdff88c2d" type="image/svg+xml">
+<link rel="stylesheet" href="../static/style.css?v=f5d4d5a093">
+<script src="../static/site.js?v=0c40fa672f" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">WB</span>William Bankler</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="../index.html#projects" aria-current="page">Projects</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#contact">Contact</a>
+      <a class="btn btn-small" href="../media/resume/William-Bankler-Resume.pdf?v=e7cdd687d5" download>Resume</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<article class="case">
+  <header class="case-head">
+    <div class="wrap">
+      <p class="crumb"><a href="../index.html#projects">Projects</a> <span aria-hidden="true">/</span> Heel-Tester Cam Machine</p>
+      
+      <h1>Heel-Tester Cam Machine</h1>
+      <p class="lede">A cam-driven hydraulic machine that reproduces the force of a human step on a rubber heel, millions of times.</p>
+      <p class="case-summary">Designed the cam profile, sized the hydraulics, modeled the full machine in SolidWorks, verified every key part against failure, and built a working 3/4-scale prototype. Every part clears its required safety factor by at least a factor of two.</p>
+      <dl class="meta"><div><dt>Role</dt><dd>Cam design, CAD, analysis, prototype</dd></div><div><dt>Team</dt><dd>Team of three</dd></div><div><dt>Tools</dt><dd>MATLAB, SolidWorks, laser cutting</dd></div><div><dt>Timeline</dt><dd>Fall 2026, Machine Analysis and Design</dd></div></dl>
+      <div class="stats stats-case"><div class="stat"><strong>6.4</strong><span>lowest safety factor (3 required)</span></div><div class="stat"><strong>0.000022 in</strong><span>motion study vs. designed lift</span></div><div class="stat"><strong>28.5°</strong><span>max pressure angle (30° limit)</span></div><div class="stat"><strong>37</strong><span>items in the full-scale assembly</span></div></div>
+    </div>
+  </header>
+  <div class="wrap">
+    <figure class="case-cover"><img src="../media/projects/heel-tester-cam-machine/cam-exploded-assembly.jpg?v=5ea28b08c0" alt="Heel-Tester Cam Machine"></figure>
+    <div class="case-body">
+      <aside class="toc" aria-label="On this page"><p class="eyebrow">On this page</p><ol><li><a href="#the-challenge">The challenge</a></li><li><a href="#my-role">My role</a></li><li><a href="#cam-design">Cam design</a></li><li><a href="#failure-analysis">Failure analysis</a></li><li><a href="#prototype-and-results">Prototype and results</a></li><li><a href="#gallery">Gallery</a></li></ol></aside>
+      <div class="prose"><section id="the-challenge" class="cs-section"><h2>The challenge</h2><p>A footwear manufacturer needs a machine that tests rubber heels against millions of cycles of walking force. A cam drives a roller follower and a piston, and the oil it displaces pushes a second piston into the heel. The heel force has to follow a target walking curve with three peaks of 112.5, 79.6, and 105.0 lb, repeating every half second.</p></section><section id="my-role" class="cs-section"><h2>My role</h2><ul><li>Designed the cam profile and wrote the MATLAB program that generates and checks it.</li><li>Calculated the machine&#x27;s loads and sized the pistons and hydraulics.</li><li>Modeled the full-scale machine in SolidWorks and produced its manufacturing drawings.</li><li>Built and tested the 3/4-scale prototype.</li></ul></section><section id="cam-design" class="cs-section"><h2>Cam design</h2><p>I compared five motion laws and chose modified sine, which gave the smallest cam while keeping the pressure angle under the 30° limit. It took three iterations to match all three force peaks, and the final cam uses six segments with <strong>0.500 in of total lift</strong> on a <strong>1.39 in base radius</strong>.</p>
+<p>A 1.500 in piston at the cam end and a 2.325 in piston at the heel turn that 0.5 in stroke into <strong>112.5 lb on the heel</strong> at only 26.5 psi of oil pressure.</p><figure class="cs-figure"><button type="button" class="shot-btn" data-full="../media/projects/heel-tester-cam-machine/cam-motion-study.jpg?v=d6bf752416" data-caption="SolidWorks motion study (dots) against the designed follower lift (line) over one revolution"><img src="../media/projects/heel-tester-cam-machine/cam-motion-study.jpg?v=d6bf752416" alt="SolidWorks motion study (dots) against the designed follower lift (line) over one revolution" loading="lazy"></button><figcaption>SolidWorks motion study (dots) against the designed follower lift (line) over one revolution</figcaption></figure></section><section id="failure-analysis" class="cs-section"><h2>Failure analysis</h2><p>Every key part was checked at the cam angle where its load is highest. The lowest safety factor is <strong>6.4</strong>, on the roller pin, against the 3 we required. The bearings are rated for about <strong>237,000 hours</strong> at the operating speed of 120 rpm, even at peak load.</p><figure class="cs-figure"><button type="button" class="shot-btn" data-full="../media/projects/heel-tester-cam-machine/cam-camshaft-stress.jpg?v=0453dcee9c" data-caption="Camshaft stress over one full turn of the cam, far below the safety-factor limit"><img src="../media/projects/heel-tester-cam-machine/cam-camshaft-stress.jpg?v=0453dcee9c" alt="Camshaft stress over one full turn of the cam, far below the safety-factor limit" loading="lazy"></button><figcaption>Camshaft stress over one full turn of the cam, far below the safety-factor limit</figcaption></figure></section><section id="prototype-and-results" class="cs-section"><h2>Prototype and results</h2><p>The 3/4-scale prototype, laser-cut from plywood, runs on its own. The final design meets all ten requirements: it matches all three force peaks, stays within the pressure-angle and curvature limits, keeps the follower in contact with the cam at all times, and clears every safety factor.</p><figure class="cs-figure"><button type="button" class="shot-btn" data-full="../media/projects/heel-tester-cam-machine/cam-prototype.jpg?v=511229dd66" data-caption="Working 3/4-scale prototype"><img src="../media/projects/heel-tester-cam-machine/cam-prototype.jpg?v=511229dd66" alt="Working 3/4-scale prototype" loading="lazy"></button><figcaption>Working 3/4-scale prototype</figcaption></figure></section></div>
+    </div>
+    <section id="gallery" class="gallery-wrap">
+      <h2>Gallery</h2>
+      <div class="gallery"><figure class="shot">
+  <button type="button" class="shot-btn" data-full="../media/projects/heel-tester-cam-machine/cam-exploded-assembly.jpg?v=5ea28b08c0" data-caption="Exploded full-scale assembly in SolidWorks">
+    <img src="../media/projects/heel-tester-cam-machine/cam-exploded-assembly.jpg?v=5ea28b08c0" alt="Exploded full-scale assembly in SolidWorks" loading="lazy">
+  </button>
+  <figcaption>Exploded full-scale assembly in SolidWorks</figcaption>
+</figure><figure class="shot">
+  <button type="button" class="shot-btn" data-full="../media/projects/heel-tester-cam-machine/cam-prototype.jpg?v=511229dd66" data-caption="Working 3/4-scale prototype">
+    <img src="../media/projects/heel-tester-cam-machine/cam-prototype.jpg?v=511229dd66" alt="Working 3/4-scale prototype" loading="lazy">
+  </button>
+  <figcaption>Working 3/4-scale prototype</figcaption>
+</figure><figure class="shot">
+  <button type="button" class="shot-btn" data-full="../media/projects/heel-tester-cam-machine/cam-motion-study.jpg?v=d6bf752416" data-caption="Motion study against the designed lift">
+    <img src="../media/projects/heel-tester-cam-machine/cam-motion-study.jpg?v=d6bf752416" alt="Motion study against the designed lift" loading="lazy">
+  </button>
+  <figcaption>Motion study against the designed lift</figcaption>
+</figure><figure class="shot">
+  <button type="button" class="shot-btn" data-full="../media/projects/heel-tester-cam-machine/cam-camshaft-stress.jpg?v=0453dcee9c" data-caption="Camshaft stress over one revolution">
+    <img src="../media/projects/heel-tester-cam-machine/cam-camshaft-stress.jpg?v=0453dcee9c" alt="Camshaft stress over one revolution" loading="lazy">
+  </button>
+  <figcaption>Camshaft stress over one revolution</figcaption>
+</figure></div>
+    </section>
+    <nav class="prevnext" aria-label="More projects"><span></span><a class="pn pn-next" href="electric-vehicle.html"><span class="muted small">Next project</span><strong>Electric Vehicle Drivetrain</strong></a></nav>
+  </div>
+</article>
+
+</main>
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p class="fine">© 2026 William Bankler</p>
+    <ul class="footer-links">
+      <li><a class="js-email " data-u="william.d.bankler" data-d="vanderbilt.edu" href="../index.html#contact">william.d.bankler [at] vanderbilt.edu</a></li>
+      <li><a href="https://www.linkedin.com/in/william-bankler" rel="noopener noreferrer" target="_blank">LinkedIn</a></li>
+      <li><a href="../media/resume/William-Bankler-Resume.pdf?v=e7cdd687d5" download>Resume</a></li>
+    </ul>
+  </div>
+</footer>
+<dialog class="lightbox" aria-label="Image viewer">
+  <button class="lightbox-close" type="button" aria-label="Close">×</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+</dialog>
+</body>
+</html>

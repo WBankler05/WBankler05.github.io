@@ -1,0 +1,56 @@
+{
+  "slug": "heel-tester-cam-machine",
+  "title": "Heel-Tester Cam Machine",
+  "status": "featured",
+  "order": 1,
+  "tagline": "A cam-driven hydraulic machine that reproduces the force of a human step on a rubber heel, millions of times.",
+  "summary": "Designed the cam profile, sized the hydraulics, modeled the full machine in SolidWorks, verified every key part against failure, and built a working 3/4-scale prototype. Every part clears its required safety factor by at least a factor of two.",
+  "cover": "media/projects/heel-tester-cam-machine/cam-exploded-assembly.jpg",
+  "tags": ["Cam design", "MATLAB", "SolidWorks", "Failure analysis", "Prototyping"],
+  "meta": {
+    "role": "Cam design, CAD, analysis, prototype",
+    "team": "Team of three",
+    "tools": "MATLAB, SolidWorks, laser cutting",
+    "timeline": "Fall 2026, Machine Analysis and Design"
+  },
+  "metrics": [
+    {"value": "6.4", "label": "lowest safety factor (3 required)"},
+    {"value": "0.000022 in", "label": "motion study vs. designed lift"},
+    {"value": "28.5°", "label": "max pressure angle (30° limit)"},
+    {"value": "37", "label": "items in the full-scale assembly"}
+  ],
+  "sections": [
+    {
+      "heading": "The challenge",
+      "body": "A footwear manufacturer needs a machine that tests rubber heels against millions of cycles of walking force. A cam drives a roller follower and a piston, and the oil it displaces pushes a second piston into the heel. The heel force has to follow a target walking curve with three peaks of 112.5, 79.6, and 105.0 lb, repeating every half second."
+    },
+    {
+      "heading": "My role",
+      "body": "- Designed the cam profile and wrote the MATLAB program that generates and checks it.\n- Calculated the machine's loads and sized the pistons and hydraulics.\n- Modeled the full-scale machine in SolidWorks and produced its manufacturing drawings.\n- Built and tested the 3/4-scale prototype."
+    },
+    {
+      "heading": "Cam design",
+      "body": "I compared five motion laws and chose modified sine, which gave the smallest cam while keeping the pressure angle under the 30° limit. It took three iterations to match all three force peaks, and the final cam uses six segments with **0.500 in of total lift** on a **1.39 in base radius**.\n\nA 1.500 in piston at the cam end and a 2.325 in piston at the heel turn that 0.5 in stroke into **112.5 lb on the heel** at only 26.5 psi of oil pressure.",
+      "image": "media/projects/heel-tester-cam-machine/cam-motion-study.jpg",
+      "image_caption": "SolidWorks motion study (dots) against the designed follower lift (line) over one revolution"
+    },
+    {
+      "heading": "Failure analysis",
+      "body": "Every key part was checked at the cam angle where its load is highest. The lowest safety factor is **6.4**, on the roller pin, against the 3 we required. The bearings are rated for about **237,000 hours** at the operating speed of 120 rpm, even at peak load.",
+      "image": "media/projects/heel-tester-cam-machine/cam-camshaft-stress.jpg",
+      "image_caption": "Camshaft stress over one full turn of the cam, far below the safety-factor limit"
+    },
+    {
+      "heading": "Prototype and results",
+      "body": "The 3/4-scale prototype, laser-cut from plywood, runs on its own. The final design meets all ten requirements: it matches all three force peaks, stays within the pressure-angle and curvature limits, keeps the follower in contact with the cam at all times, and clears every safety factor.",
+      "image": "media/projects/heel-tester-cam-machine/cam-prototype.jpg",
+      "image_caption": "Working 3/4-scale prototype"
+    }
+  ],
+  "gallery": [
+    {"src": "media/projects/heel-tester-cam-machine/cam-exploded-assembly.jpg", "caption": "Exploded full-scale assembly in SolidWorks"},
+    {"src": "media/projects/heel-tester-cam-machine/cam-prototype.jpg", "caption": "Working 3/4-scale prototype"},
+    {"src": "media/projects/heel-tester-cam-machine/cam-motion-study.jpg", "caption": "Motion study against the designed lift"},
+    {"src": "media/projects/heel-tester-cam-machine/cam-camshaft-stress.jpg", "caption": "Camshaft stress over one revolution"}
+  ]
+}

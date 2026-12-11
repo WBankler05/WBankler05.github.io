@@ -208,7 +208,7 @@ code { font-family: var(--mono); font-size: .9em; background: var(--surface-2); 
 .stats-case { margin: 16px 0 40px; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
 .stats-case .stat strong { color: var(--accent); }
 .case-cover { margin: 40px 0 0; }
-.case-cover img { width: 100%; max-height: 560px; object-fit: cover; border-radius: 18px; border: 1px solid var(--line); background: var(--surface); }
+.case-cover img { width: 100%; max-height: 560px; object-fit: contain; border-radius: 18px; border: 1px solid var(--line); background: var(--surface); }
 .case-body { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 56px; padding: 56px 0 24px; }
 .toc { position: sticky; top: 96px; align-self: start; }
 .toc ol { list-style: none; margin: 0; padding: 0; border-left: 1px solid var(--line); }

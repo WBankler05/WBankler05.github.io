@@ -2,7 +2,7 @@
   "slug": "steel-truss",
   "title": "Welded Steel Truss",
   "status": "featured",
-  "order": 2,
+  "order": 3,
   "tagline": "Predicting where a welded truss would fail, then loading it until it did.",
   "summary": "Designed, MIG welded, and load-tested a steel truss as the prototype for a bridge reconnecting Nashville's Jefferson Street over I-40. It failed at 246.8 lb in the exact members and failure mode I predicted.",
   "cover": "media/projects/steel-truss/truss-assembled.jpg",

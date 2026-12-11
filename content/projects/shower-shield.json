@@ -2,11 +2,16 @@
   "slug": "shower-shield",
   "title": "Adaptive Shower Shield",
   "status": "featured",
-  "order": 4,
+  "order": 5,
   "tagline": "An assistive device designed with, and for, one specific user.",
   "summary": "Through Tikkun Olam Makers, my team developed an adjustable facial shower shield for a child with autism and sensory processing disorder. I designed and iterated the thermoplastic ear guard that made it adjustable and comfortable.",
   "cover": "media/projects/shower-shield/shield-final.jpg",
-  "tags": ["Assistive technology", "SolidWorks", "Human-centered design", "Prototyping"],
+  "tags": [
+    "Assistive technology",
+    "SolidWorks",
+    "Human-centered design",
+    "Prototyping"
+  ],
   "meta": {
     "role": "Ear guard design and fabrication, symposium presentation",
     "team": "Tikkun Olam Makers team",
@@ -14,8 +19,14 @@
     "timeline": ""
   },
   "metrics": [
-    {"value": "Adjustable", "label": "ear guard fit after iteration"},
-    {"value": "Positive", "label": "feedback from user and caregiver"}
+    {
+      "value": "Adjustable",
+      "label": "ear guard fit after iteration"
+    },
+    {
+      "value": "Positive",
+      "label": "feedback from user and caregiver"
+    }
   ],
   "sections": [
     {
@@ -36,7 +47,13 @@
     }
   ],
   "gallery": [
-    {"src": "media/projects/shower-shield/shield-final.jpg", "caption": "Final shower shield design"},
-    {"src": "media/projects/shower-shield/shield-earguard-cad.jpg", "caption": "Ear guard SolidWorks model"}
+    {
+      "src": "media/projects/shower-shield/shield-final.jpg",
+      "caption": "Final shower shield design"
+    },
+    {
+      "src": "media/projects/shower-shield/shield-earguard-cad.jpg",
+      "caption": "Ear guard SolidWorks model"
+    }
   ]
 }

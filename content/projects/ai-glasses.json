@@ -2,11 +2,15 @@
   "slug": "ai-glasses",
   "title": "AI-Integrated Smart Glasses",
   "status": "hidden",
-  "order": 6,
+  "order": 7,
   "tagline": "Hands-free, real-time feedback from a personal AI agent.",
   "summary": "Concepting and prototyping smart glasses that connect to a personal AI agent. I modeled the preliminary frame in SolidWorks and researched the components needed for power and audio and video transmission.",
   "cover": "media/projects/ai-glasses/glasses-cad.jpg",
-  "tags": ["SolidWorks", "Product development", "Wearables"],
+  "tags": [
+    "SolidWorks",
+    "Product development",
+    "Wearables"
+  ],
   "meta": {
     "role": "Frame design, component research",
     "team": "Solo",
@@ -29,6 +33,9 @@
     }
   ],
   "gallery": [
-    {"src": "media/projects/ai-glasses/glasses-cad.jpg", "caption": "Preliminary frame design in SolidWorks"}
+    {
+      "src": "media/projects/ai-glasses/glasses-cad.jpg",
+      "caption": "Preliminary frame design in SolidWorks"
+    }
   ]
 }

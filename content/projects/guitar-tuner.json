@@ -2,7 +2,7 @@
   "slug": "guitar-tuner",
   "title": "Digital Guitar Tuner",
   "status": "featured",
-  "order": 3,
+  "order": 4,
   "tagline": "Live frequency detection for all six strings with LabVIEW, an FFT, and a DAQ.",
   "summary": "Built a LabVIEW virtual instrument that samples a guitar through an NI DAQ, finds the fundamental with an FFT, and classifies each string as flat, in tune, or sharp. Average accuracy was 93.9% across all six strings.",
   "cover": "media/projects/guitar-tuner/tuner-front-panel.jpg",

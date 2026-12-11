@@ -2,7 +2,7 @@
   "slug": "banklerbot",
   "title": "BanklerBot: AI Operating System",
   "status": "in-progress",
-  "order": 5,
+  "order": 6,
   "tagline": "A personal knowledge system wired directly into an AI agent.",
   "summary": "Designing and building a personal AI operating system: an Obsidian knowledge vault integrated with Claude that unifies ideation, project tracking, task management, and long-term knowledge.",
   "cover": "media/projects/banklerbot/bb-vault-graph.jpg",
