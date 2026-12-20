@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Wordle Testbed: A Bot That Plays Like Me | William Bankler</title>
+<meta name="description" content="Building a Wordle bot that learns my guessing style from screen recordings of my own games, plays each puzzle I play, and is scored against three simpler players on dates it never saw.">
+<meta property="og:title" content="Wordle Testbed: A Bot That Plays Like Me | William Bankler"><meta property="og:description" content="Building a Wordle bot that learns my guessing style from screen recordings of my own games, plays each puzzle I play, and is scored against three simpler players on dates it never saw."><meta property="og:type" content="website"><meta property="og:image" content="https://wbankler05.github.io/media/projects/wordle-testbed/wordle-board.jpg">
+<link rel="icon" href="../static/favicon.svg?v=afdff88c2d" type="image/svg+xml">
+<link rel="stylesheet" href="../static/style.css?v=f5d4d5a093">
+<script src="../static/site.js?v=0c40fa672f" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">WB</span>William Bankler</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="../index.html#projects" aria-current="page">Projects</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#contact">Contact</a>
+      <a class="btn btn-small" href="../media/resume/William-Bankler-Resume.pdf?v=e7cdd687d5" download>Resume</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<article class="case">
+  <header class="case-head">
+    <div class="wrap">
+      <p class="crumb"><a href="../index.html#projects">Projects</a> <span aria-hidden="true">/</span> Wordle Testbed: A Bot That Plays Like Me</p>
+      <span class="badge">In progress</span>
+      <h1>Wordle Testbed: A Bot That Plays Like Me</h1>
+      <p class="lede">A small, readable model that learns my Wordle guessing from screen recordings of my own games.</p>
+      <p class="case-summary">Building a Wordle bot that learns my guessing style from screen recordings of my own games, plays each puzzle I play, and is scored against three simpler players on dates it never saw.</p>
+      <dl class="meta"><div><dt>Role</dt><dd>Sole designer and builder</dd></div><div><dt>Team</dt><dd>Solo</dd></div><div><dt>Tools</dt><dd>Python, NumPy, Claude, Git</dd></div><div><dt>Timeline</dt><dd>2026 to present</dd></div></dl>
+      <div class="stats stats-case"><div class="stat"><strong>65</strong><span>hard-mode games read automatically from 76 recordings</span></div><div class="stat"><strong>35 of 35</strong><span>held-out dates where it beat the solver at predicting my moves</span></div><div class="stat"><strong>32 of 32</strong><span>held-out puzzles won by the bot</span></div><div class="stat"><strong>100</strong><span>automated tests</span></div></div>
+    </div>
+  </header>
+  <div class="wrap">
+    <figure class="case-cover"><img src="../media/projects/wordle-testbed/wordle-board.jpg?v=809ca26261" alt="Wordle Testbed: A Bot That Plays Like Me"></figure>
+    <div class="case-body">
+      <aside class="toc" aria-label="On this page"><p class="eyebrow">On this page</p><ol><li><a href="#the-idea">The idea</a></li><li><a href="#what-i-have-built-so-far">What I have built so far</a></li><li><a href="#results-so-far">Results so far</a></li><li><a href="#next-steps">Next steps</a></li><li><a href="#gallery">Gallery</a></li></ol></aside>
+      <div class="prose"><section id="the-idea" class="cs-section"><h2>The idea</h2><p>Wordle is a small, easily scored game, which makes it a good place to test whether a model can learn one person&#x27;s decisions. The goal is a bot that plays like me, not a perfect solver, and that still wins.</p></section><section id="what-i-have-built-so-far" class="cs-section"><h2>What I have built so far</h2><ul><li>A rules engine and a referee that runs the bot as a separate process and gives it only colours, with a test that proves the bot never sees the answer.</li><li>A video reader that turns my screen recordings into checked game records: 76 videos, every one ending as a record or a flagged error.</li><li>A readable model with 85 weights (clues, word choice, letters, and first and last letters), fitted only on my games from before each date.</li><li>A walk-forward test that scores the model against three baselines: a random word that fits, the most common word that fits, and a solver.</li><li>Daily automation that freezes the model each morning, plays the new puzzle when my recording arrives, and writes a bot-versus-me record.</li></ul></section><section id="results-so-far" class="cs-section"><h2>Results so far</h2><p>On 35 held-out dates, the model predicted my next guess better than all three baselines, with my word in its top three 40% of the time against 26% to 34% for the others. Playing on its own, the bot won all 32 held-out puzzles in 4.12 guesses on average. On overall playing style it beats the random player and the solver, and ties the most-common-word player.</p></section><section id="next-steps" class="cs-section"><h2>Next steps</h2><p>Add a narrator that explains each game in plain language, and weekly summaries that suggest new features for the model.</p></section></div>
+    </div>
+    <section id="gallery" class="gallery-wrap">
+      <h2>Gallery</h2>
+      <div class="gallery"><figure class="shot">
+  <button type="button" class="shot-btn" data-full="../media/projects/wordle-testbed/wordle-board.jpg?v=809ca26261" data-caption="The bot and me on the same held-out puzzle">
+    <img src="../media/projects/wordle-testbed/wordle-board.jpg?v=809ca26261" alt="The bot and me on the same held-out puzzle" loading="lazy">
+  </button>
+  <figcaption>The bot and me on the same held-out puzzle</figcaption>
+</figure><figure class="shot">
+  <button type="button" class="shot-btn" data-full="../media/projects/wordle-testbed/wordle-chart.jpg?v=24e61af68c" data-caption="Predicting my next guess against three baselines">
+    <img src="../media/projects/wordle-testbed/wordle-chart.jpg?v=24e61af68c" alt="Predicting my next guess against three baselines" loading="lazy">
+  </button>
+  <figcaption>Predicting my next guess against three baselines</figcaption>
+</figure></div>
+    </section>
+    <nav class="prevnext" aria-label="More projects"><a class="pn pn-prev" href="banklerbot.html"><span class="muted small">Previous project</span><strong>BanklerBot: AI Operating System</strong></a><span></span></nav>
+  </div>
+</article>
+
+</main>
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p class="fine">© 2026 William Bankler</p>
+    <ul class="footer-links">
+      <li><a class="js-email " data-u="william.d.bankler" data-d="vanderbilt.edu" href="../index.html#contact">william.d.bankler [at] vanderbilt.edu</a></li>
+      <li><a href="https://www.linkedin.com/in/william-bankler" rel="noopener noreferrer" target="_blank">LinkedIn</a></li>
+      <li><a href="../media/resume/William-Bankler-Resume.pdf?v=e7cdd687d5" download>Resume</a></li>
+    </ul>
+  </div>
+</footer>
+<dialog class="lightbox" aria-label="Image viewer">
+  <button class="lightbox-close" type="button" aria-label="Close">×</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+</dialog>
+</body>
+</html>

@@ -1,0 +1,67 @@
+{
+  "slug": "wordle-testbed",
+  "title": "Wordle Testbed: A Bot That Plays Like Me",
+  "status": "in-progress",
+  "order": 7,
+  "tagline": "A small, readable model that learns my Wordle guessing from screen recordings of my own games.",
+  "summary": "Building a Wordle bot that learns my guessing style from screen recordings of my own games, plays each puzzle I play, and is scored against three simpler players on dates it never saw.",
+  "cover": "media/projects/wordle-testbed/wordle-board.jpg",
+  "tags": [
+    "Python",
+    "Machine learning",
+    "Computer vision",
+    "Testing"
+  ],
+  "meta": {
+    "role": "Sole designer and builder",
+    "team": "Solo",
+    "tools": "Python, NumPy, Claude, Git",
+    "timeline": "2026 to present"
+  },
+  "metrics": [
+    {
+      "value": "65",
+      "label": "hard-mode games read automatically from 76 recordings"
+    },
+    {
+      "value": "35 of 35",
+      "label": "held-out dates where it beat the solver at predicting my moves"
+    },
+    {
+      "value": "32 of 32",
+      "label": "held-out puzzles won by the bot"
+    },
+    {
+      "value": "100",
+      "label": "automated tests"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The idea",
+      "body": "Wordle is a small, easily scored game, which makes it a good place to test whether a model can learn one person's decisions. The goal is a bot that plays like me, not a perfect solver, and that still wins."
+    },
+    {
+      "heading": "What I have built so far",
+      "body": "- A rules engine and a referee that runs the bot as a separate process and gives it only colours, with a test that proves the bot never sees the answer.\n- A video reader that turns my screen recordings into checked game records: 76 videos, every one ending as a record or a flagged error.\n- A readable model with 85 weights (clues, word choice, letters, and first and last letters), fitted only on my games from before each date.\n- A walk-forward test that scores the model against three baselines: a random word that fits, the most common word that fits, and a solver.\n- Daily automation that freezes the model each morning, plays the new puzzle when my recording arrives, and writes a bot-versus-me record."
+    },
+    {
+      "heading": "Results so far",
+      "body": "On 35 held-out dates, the model predicted my next guess better than all three baselines, with my word in its top three 40% of the time against 26% to 34% for the others. Playing on its own, the bot won all 32 held-out puzzles in 4.12 guesses on average. On overall playing style it beats the random player and the solver, and ties the most-common-word player."
+    },
+    {
+      "heading": "Next steps",
+      "body": "Add a narrator that explains each game in plain language, and weekly summaries that suggest new features for the model."
+    }
+  ],
+  "gallery": [
+    {
+      "src": "media/projects/wordle-testbed/wordle-board.jpg",
+      "caption": "The bot and me on the same held-out puzzle"
+    },
+    {
+      "src": "media/projects/wordle-testbed/wordle-chart.jpg",
+      "caption": "Predicting my next guess against three baselines"
+    }
+  ]
+}
